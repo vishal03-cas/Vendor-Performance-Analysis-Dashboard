@@ -1,0 +1,9 @@
+2025-08-28 09:53:07,763 - INFO - Ingesting begin_inventory.csv in db
+2025-08-28 09:53:14,563 - INFO - Ingesting end_inventory.csv in db
+2025-08-28 09:53:25,439 - INFO - Ingesting purchases.csv in db
+2025-08-28 09:54:05,089 - INFO - Ingesting purchase_prices.csv in db
+2025-08-28 09:54:09,641 - INFO - Ingesting sales.csv in db
+2025-08-28 09:54:50,295 - INFO - Ingesting vendor_invoice.csv in db
+2025-08-28 09:54:50,472 - INFO - ----------Ingestion Complete---------
+2025-08-28 09:54:50,472 - INFO - 
+Total Time Taken: 1.7226251761118572 minutes
